@@ -3,3 +3,7 @@ packages:
 
 allowBuilds:
   esbuild: true
+
+# VitePress 1.x still pins Vite 5; keep the patched docs server isolated from the package build.
+overrides:
+  vitepress@1.6.4>vite: "~6.4.4"
